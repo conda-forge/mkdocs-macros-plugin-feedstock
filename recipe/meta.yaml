@@ -10,7 +10,7 @@ source:
   sha256: 12aa45ce7ecb7a445c66b9f649f3dd05e9b92e8af6bc65e4acd91d26f878c01f
 
 build:
-  number: 0
+  number: 1
   script: {{ PYTHON }} -m pip install . -vv
   noarch: python
 
@@ -27,7 +27,8 @@ requirements:
     - packaging
     - pathspec
     - python-dateutil
-    - super-collections
+    - requests
+    - super-collections >=0.6.2
     - termcolor
     - pyyaml
 
